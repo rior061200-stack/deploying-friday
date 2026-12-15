@@ -8,7 +8,7 @@ Entry for the [One Line, Real Pain: Deploying on a Friday](https://make.fun/boun
 
 ## The line
 
-A cautious 1% rollout at 4:52 p.m. — and by 4:53 the entire 1% is the CEO, screen-sharing live to 30 investors. The safety measure becomes the audience.
+A cautious 1% rollout, one relieved exhale — then the CEO demo laptop, HDMI'd to 30 investors at 4:53, refreshes into the entire 1%. The safety measure becomes the audience.
 
 ## Run
 
@@ -16,4 +16,4 @@ A cautious 1% rollout at 4:52 p.m. — and by 4:53 the entire 1% is the CEO, scr
 python3 main.py
 ```
 
-Writes the entry line (126 characters, 90.0% of the 140-character gate) to `/output/entry.txt`. Verified locally: two runs are byte-identical (sha256 `1a1243580113f6225ba34f7eb9cf949d59fedca97d46fe139834d9db40ffdb8f`).
+Writes the entry line (130 characters, 92.9% of the 140-character gate) to `/output/entry.txt`, with no trailing newline so two runs are byte-identical.
